@@ -1,5 +1,5 @@
 {
-  "gerado_em": "01/12/2026 17:11",
+  "gerado_em": "01/12/2026 17:12",
   "painel": {
     "versao": "3.9.0",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.17.0",
+      "versao": "2.19.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "1b67d91cab30577b4b68ab9d5ae1ae81",
-      "sha256": "d96da659ab77968fe45b1b2ce681da3c3cf5b6ed66ede72bdf2a127ce967586c",
-      "notas": "Nomes no LayOut: agora escolhe enviar os ambientes novos (anotados pelo plugin) e/ou os antigos (texto 3D lido)."
+      "iv": "3ce0c6c70591e18ae3f94dc314010be4",
+      "sha256": "7beff76920edb1698775f14f7ca961bbe678c397345290c942cd5f98b0902e62",
+      "notas": "Área do Ambiente 2.19.0: hachura e pintura dos ambientes, novas opções na janela."
     },
     {
       "pasta": "esquadrias_relatorio",
