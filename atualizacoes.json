@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 17:12",
+  "gerado_em": "01/12/2026 17:31",
   "painel": {
-    "versao": "3.9.0",
+    "versao": "3.9.1",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "a0bbdebf626ee6d375a57de79f5dbc81",
-    "sha256": "e211ac737f4dd49294841fb67aeff3e5b02b91258b298fd4c7b5ac5a76c99b8f",
-    "notas": "Barras em duas colunas (Coluna 1 e Coluna 2), com as ferramentas de cada tema lado a lado, como o Conjunto grande; ícone do painel em quadradinhos."
+    "iv": "b1fb5a4e59e5af1c1a286416dc2f862b",
+    "sha256": "9c51594a5e847a77ac15d90095501558686c9ee70a57185db3276686c08ed04a",
+    "notas": "Ícones LINEAR TECH: linha técnica marrom-escuro com detalhes em cobre."
   },
   "plugins": [
     {
