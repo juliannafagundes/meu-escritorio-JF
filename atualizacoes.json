@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 16:54",
+  "gerado_em": "01/12/2026 17:07",
   "painel": {
-    "versao": "3.8.0",
+    "versao": "3.8.1",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "197dcac76d15b1fd19569c2ab6cfe636",
-    "sha256": "7609afe8915236a2d4a7ba6408a3a63a758ee8cbbc095e56b1836a568d4373ef",
-    "notas": "A barra de ferramentas virou duas (Ferramentas 1 e 2) para encaixar lado a lado, como o Conjunto grande."
+    "iv": "4837c32533815911c25807461346ce23",
+    "sha256": "87eb11cacb572b29dfaed9f4c86a2ffb5544a436d321d88730e089072f770bda",
+    "notas": "Ícones coloridos com uma cor por tema (portas verde, Print/Tour azul, anotações laranja, área amarelo, esquadrias roxo, marcenaria caramelo, checklist turquesa, mobiliário rosa, pontos vermelho)."
   },
   "plugins": [
     {
