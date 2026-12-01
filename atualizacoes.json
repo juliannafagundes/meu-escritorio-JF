@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.19.0",
+      "versao": "2.21.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "3ce0c6c70591e18ae3f94dc314010be4",
-      "sha256": "7beff76920edb1698775f14f7ca961bbe678c397345290c942cd5f98b0902e62",
-      "notas": "Área do Ambiente 2.19.0: hachura e pintura dos ambientes, novas opções na janela."
+      "iv": "c4a9e8d33f07d4d4cced52533b9b9997",
+      "sha256": "3102b28fffc55167d0a322d75c02051a75bd86c8ffe6e074e2f2bfe5c89efacd",
+      "notas": "Área do Ambiente 2.21.0: hachura de revestimento passando a linha nas paredes (como a Tinta), sem os vãos, com início da paginação (esquerda/centro/direita), cor da peça inicial, cálculo do m² no relatório e botão para atualizar as linhas já desenhadas."
     },
     {
       "pasta": "esquadrias_relatorio",
