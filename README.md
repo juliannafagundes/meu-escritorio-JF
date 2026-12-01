@@ -2,7 +2,7 @@
 
 Arquivos lidos automaticamente pelo plugin JF - Meu Escritório. Não mude os nomes nem apague o atualizacoes.json.
 
-Painel: versão 3.7.5
+Painel: versão 3.8.0
 
 | Tema | Plugin | Versão |
 |---|---|---|

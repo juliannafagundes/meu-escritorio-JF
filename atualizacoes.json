@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 16:53",
+  "gerado_em": "01/12/2026 16:54",
   "painel": {
-    "versao": "3.7.5",
+    "versao": "3.8.0",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "77779e24f0f1771316f4dc28afbd6ebf",
-    "sha256": "350faa942707b190b4a882489ab2c669e6e32c96da9ac7077fb42841daac325b",
-    "notas": "Ícones novos coloridos (chapados, contorno cinza-azulado)."
+    "iv": "197dcac76d15b1fd19569c2ab6cfe636",
+    "sha256": "7609afe8915236a2d4a7ba6408a3a63a758ee8cbbc095e56b1836a568d4373ef",
+    "notas": "A barra de ferramentas virou duas (Ferramentas 1 e 2) para encaixar lado a lado, como o Conjunto grande."
   },
   "plugins": [
     {
