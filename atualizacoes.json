@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 16:28",
+  "gerado_em": "01/12/2026 16:53",
   "painel": {
-    "versao": "3.7.4",
+    "versao": "3.7.5",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "8bd2cbb2cd482d1d7ee4b053db6101cb",
-    "sha256": "e80ad76ecdbedc9b16f29664a1ac1e0ab5c266eebd0c6ae4e5b797a9a8849649",
-    "notas": "Ícones com traço fino."
+    "iv": "77779e24f0f1771316f4dc28afbd6ebf",
+    "sha256": "350faa942707b190b4a882489ab2c669e6e32c96da9ac7077fb42841daac325b",
+    "notas": "Ícones novos coloridos (chapados, contorno cinza-azulado)."
   },
   "plugins": [
     {
