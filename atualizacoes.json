@@ -1,11 +1,11 @@
 {
   "gerado_em": "01/12/2026 17:31",
   "painel": {
-    "versao": "3.9.1",
+    "versao": "3.9.2",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "b1fb5a4e59e5af1c1a286416dc2f862b",
-    "sha256": "9c51594a5e847a77ac15d90095501558686c9ee70a57185db3276686c08ed04a",
-    "notas": "Ícones LINEAR TECH: linha técnica marrom-escuro com detalhes em cobre."
+    "iv": "c2484d8323cf5c9aeaa5216da3073abb",
+    "sha256": "ec8f5d5044baf915043d67ed02e1f1cfc593c21f8d0ce004d2f0aa0522cbd7b2",
+    "notas": "Barra única \"Conjunto\" com todos os plugins em pares, igual ao Conjunto grande do SketchUp: estreite a barra até 2 botões de largura para ficar em duas colunas, com uma linha separando cada tema. Substitui as barras Coluna 1/Coluna 2."
   },
   "plugins": [
     {
