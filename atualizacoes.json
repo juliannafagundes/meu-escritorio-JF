@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 17:07",
+  "gerado_em": "01/12/2026 17:11",
   "painel": {
-    "versao": "3.8.1",
+    "versao": "3.9.0",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "4837c32533815911c25807461346ce23",
-    "sha256": "87eb11cacb572b29dfaed9f4c86a2ffb5544a436d321d88730e089072f770bda",
-    "notas": "Ícones coloridos com uma cor por tema (portas verde, Print/Tour azul, anotações laranja, área amarelo, esquadrias roxo, marcenaria caramelo, checklist turquesa, mobiliário rosa, pontos vermelho)."
+    "iv": "a0bbdebf626ee6d375a57de79f5dbc81",
+    "sha256": "e211ac737f4dd49294841fb67aeff3e5b02b91258b298fd4c7b5ac5a76c99b8f",
+    "notas": "Barras em duas colunas (Coluna 1 e Coluna 2), com as ferramentas de cada tema lado a lado, como o Conjunto grande; ícone do painel em quadradinhos."
   },
   "plugins": [
     {
