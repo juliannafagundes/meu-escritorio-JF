@@ -1,11 +1,11 @@
 {
-  "gerado_em": "01/12/2026 16:12",
+  "gerado_em": "01/12/2026 16:25",
   "painel": {
-    "versao": "3.7.2",
+    "versao": "3.7.3",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "7b532668b088685cc31d39e691986998",
-    "sha256": "70d35c29b5bdc15828e56f8b1d2d3dc1f11629afeb11914a6806a45ea1234b50",
-    "notas": "Ícones novos: traço marrom com preenchimento areia, sem fundo."
+    "iv": "b6d86741d192f100555f783cd76efb23",
+    "sha256": "d23bc9a1ea1b01bd76ffecc79d8162dcb5fb9195a79735d78200c9645ba8f0a6",
+    "notas": "Ícones novos, mais fáceis de reconhecer: contorno limpo (estilo Figma), cada tema com a sua cor."
   },
   "plugins": [
     {
