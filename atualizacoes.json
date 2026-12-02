@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.25.0",
+      "versao": "2.26.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "5346823bc066c769b22f7d1cd6763295",
-      "sha256": "7f3292b02f2e1a3ad3cba9622824e073895efcbc2a490584bd64837b93180a81",
-      "notas": "Área do Ambiente 2.25.0: novos botões Tinta e Porcelanato no Meu Escritório (abrem direto na aba) e ajustes na paginação."
+      "iv": "5e2c199f25e3c5007aef5d9cd309bfc0",
+      "sha256": "3046d75d0956ec656720213deb20167aa1efc110e9c2d261b26f17b6a4e9badf",
+      "notas": "Área do Ambiente 2.26.0: 5 opções de início da paginação com simulação no modelo antes de escolher, e atualizar hachuras selecionadas (cor, espessura, peça de início, tamanho, foto)."
     },
     {
       "pasta": "esquadrias_relatorio",
