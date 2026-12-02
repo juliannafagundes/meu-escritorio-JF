@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.26.1",
+      "versao": "2.26.7",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "e9f1d746e57bc09831d47903de20ba46",
-      "sha256": "9d5f5825d7223b12199441c7e6198f4b1839b8f71be567dbd1edf91092bce1a8",
-      "notas": "Área do Ambiente 2.26.1: 8 cores para a peça de início (Azul, Verde, Vermelho, Laranja, Roxo, Rosa, Amarelo, Turquesa) e botão \"+ Adicionar cor\" para quantas precisar."
+      "iv": "2da020b8cf3ec84dcf4e44ae03a636ec",
+      "sha256": "2a8a46fb4cb0d64e4717af1f73ab3aba5ddc3e56213df55b24aa0970b9c61bfc",
+      "notas": "Área do Ambiente 2.26.7: contorno grosso em volta dos vãos na paginação, lista de materiais já usados nas abas Tinta e Porcelanato, e a linha da Tinta atravessa móveis e louças encostados na parede."
     },
     {
       "pasta": "esquadrias_relatorio",
