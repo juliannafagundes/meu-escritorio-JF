@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.26.0",
+      "versao": "2.26.1",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "5e2c199f25e3c5007aef5d9cd309bfc0",
-      "sha256": "3046d75d0956ec656720213deb20167aa1efc110e9c2d261b26f17b6a4e9badf",
-      "notas": "Área do Ambiente 2.26.0: 5 opções de início da paginação com simulação no modelo antes de escolher, e atualizar hachuras selecionadas (cor, espessura, peça de início, tamanho, foto)."
+      "iv": "e9f1d746e57bc09831d47903de20ba46",
+      "sha256": "9d5f5825d7223b12199441c7e6198f4b1839b8f71be567dbd1edf91092bce1a8",
+      "notas": "Área do Ambiente 2.26.1: 8 cores para a peça de início (Azul, Verde, Vermelho, Laranja, Roxo, Rosa, Amarelo, Turquesa) e botão \"+ Adicionar cor\" para quantas precisar."
     },
     {
       "pasta": "esquadrias_relatorio",
