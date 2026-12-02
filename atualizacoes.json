@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.22.0",
+      "versao": "2.23.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "7c633b65da350ff758b1d862a015e37f",
-      "sha256": "b67ac6e264363e7e951eac56d98dd5e2127010c164c84c648e96177a5f647a99",
-      "notas": "Área do Ambiente 2.22.0: lista dos ambientes na aba Porcelanato com as paginações já feitas (m², material, localizar e editar) e melhorias na hachura."
+      "iv": "1b7319c79745477bcc8622d6e64008f5",
+      "sha256": "2ff451593942ae70b0416a19039b08b8b3841e79f952ee8901ae5c8921402fe4",
+      "notas": "Área do Ambiente 2.23.0: foto do porcelanato na paginação (textura no tamanho da peça, guardada no modelo)."
     },
     {
       "pasta": "esquadrias_relatorio",
