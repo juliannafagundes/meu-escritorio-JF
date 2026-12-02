@@ -11,7 +11,7 @@ Painel: versão 3.9.2
 | 02 - Print e Tour 360 | JF - Tour 360 IA | 1.0.1 |
 | 02 - Print e Tour 360 | JF - Visualizador 3D | 1.2.0 |
 | 03 - Det. Anotações | JF - Etiquetas Anotação | 1.6.0 |
-| 04 - Área dos Ambientes | JF - Área do Ambiente | 2.24.0 |
+| 04 - Área dos Ambientes | JF - Área do Ambiente | 2.25.0 |
 | 05 - Tabela das Esquadrias | JF - Gerar Relatório - Esquadrias | 1.23.4 |
 | 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.5.1 |
 | 07 - Checklist do Projeto | JF - Checklist do projeto | 1.5.0 |

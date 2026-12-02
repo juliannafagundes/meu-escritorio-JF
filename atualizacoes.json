@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.24.0",
+      "versao": "2.25.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "4aa85ab37429f78a31309a2aee33399d",
-      "sha256": "bc2a920eb09beb943105f7a12126d0dbed9c82c82c2acc278a5b580c267ecb7d",
-      "notas": "Área do Ambiente 2.24.0: novas etiquetas da paginação (HACHURA, ÁREA e SETAS), afastamento da hachura em relação à parede (padrão 5 mm) e ajustes na lista de ambientes."
+      "iv": "5346823bc066c769b22f7d1cd6763295",
+      "sha256": "7f3292b02f2e1a3ad3cba9622824e073895efcbc2a490584bd64837b93180a81",
+      "notas": "Área do Ambiente 2.25.0: novos botões Tinta e Porcelanato no Meu Escritório (abrem direto na aba) e ajustes na paginação."
     },
     {
       "pasta": "esquadrias_relatorio",
