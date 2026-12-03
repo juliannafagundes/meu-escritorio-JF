@@ -71,12 +71,12 @@
     {
       "pasta": "esquadrias_relatorio",
       "titulo": "JF - Gerar Relatório - Esquadrias",
-      "versao": "1.23.4",
+      "versao": "1.24.0",
       "tema": "05 - Tabela das Esquadrias",
       "arquivo": "plugins/esquadrias_relatorio.jfpack",
-      "iv": "3c96205a8eeab8a8fc45d3fe3a41fc26",
-      "sha256": "2dc81c793f3b1c898990ed11b2896b5c50ac578fc1ea0f773ddb8d8514df19a9",
-      "notas": "Medida de portas desenhadas em 2D corrigida; o símbolo P1 não \"anda\" mais para longe da esquadria."
+      "iv": "052257802aa2396e5b0ea0a12760088b",
+      "sha256": "f2ca8f6ae58e66ae94da806b7a1f8d715f918ea25bf17d8628d89d76bbbc78e6",
+      "notas": "Esquadrias 1.24.0: o símbolo guarda uma cópia dos dados da esquadria; se o grupo for explodido e agrupado de novo, o plugin recupera código, tipo, material e medidas sozinho."
     },
     {
       "pasta": "jf_det_marcenaria",
