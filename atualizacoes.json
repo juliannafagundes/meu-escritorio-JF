@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.27.0",
+      "versao": "2.27.2",
       "tema": "04 - Quantitativos de Acabamentos",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "13d31353d1689ad81ad0a02ef67c0290",
-      "sha256": "c15103572b267dd3c44a60d9e2f33c1c40b67d1d74144c392237dd6837e5d21e",
-      "notas": "Área do Ambiente 2.27.0: Acabamentos de Parede (tinta, textura, papel de parede, gesso 3D) com forma branca de 2 mm, Paginação de Piso e Parede com rodapé, nova aba Etiquetas por cena e nomes de etiqueta novos."
+      "iv": "ef40072b66fe26a3600bbf619cc19a29",
+      "sha256": "e5bc3a80fc0a64bff9b07f79e0ad4ef2d38f6c98be3fe1a2098de4d07218826d",
+      "notas": "Área do Ambiente 2.27.2: rodapé em metro linear no relatório, foto do porcelanato girada peça por peça (sem repetir igual), botão para criar todas as etiquetas da Config. e nome no texto editável na hachura."
     },
     {
       "pasta": "esquadrias_relatorio",
