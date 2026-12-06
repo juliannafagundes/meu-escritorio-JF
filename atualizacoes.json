@@ -1,11 +1,11 @@
 {
-  "gerado_em": "06/12/2026 01:39",
+  "gerado_em": "06/12/2026 02:07",
   "painel": {
-    "versao": "3.9.3",
+    "versao": "3.9.4",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "ec5e2481a85bb542448e6f1a303d8f17",
-    "sha256": "7149be47dc29263a737d8b9f41cafac2abf4f9359768854cc55fb70639e40fda",
-    "notas": "Painel 3.9.3: ícone LINEAR TECH para o novo plugin Seções e Vistas (tema 05)."
+    "iv": "e140a271940c85ff6f07aa536c5a2493",
+    "sha256": "662be387241a19e85c49cdaf21a31c5e6020b546934c18200540c4e5f427b925",
+    "notas": "Painel 3.9.4: Quantitativos de Acabamentos mantém o ícone LINEAR TECH."
   },
   "plugins": [
     {
@@ -60,13 +60,13 @@
     },
     {
       "pasta": "jf_gerar_relatorio",
-      "titulo": "JF - Área do Ambiente",
-      "versao": "2.27.2",
+      "titulo": "JF - Quantitativos de Acabamentos",
+      "versao": "2.27.4",
       "tema": "01 - Quantitativos de Acabamentos",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "ef40072b66fe26a3600bbf619cc19a29",
-      "sha256": "e5bc3a80fc0a64bff9b07f79e0ad4ef2d38f6c98be3fe1a2098de4d07218826d",
-      "notas": "Área do Ambiente 2.27.2: rodapé em metro linear no relatório, foto do porcelanato girada peça por peça (sem repetir igual), botão para criar todas as etiquetas da Config. e nome no texto editável na hachura."
+      "iv": "1861570a7da9acb3d0ddbb7c22994f84",
+      "sha256": "e806682a7a7250bbbac89eb262c7a8f4acd6280c078b8499cda9709cbaa7017b",
+      "notas": "Quantitativos de Acabamentos 2.27.4 (antigo Área do Ambiente): novo nome e aba Etiquetas mais rápida — arrastar para marcar várias, Shift+clique, Marcar/Desmarcar tudo, Selecionar todas as cenas e desfazer."
     },
     {
       "pasta": "esquadrias_relatorio",

@@ -2,11 +2,11 @@
 
 Arquivos lidos automaticamente pelo plugin JF - Meu Escritório. Não mude os nomes nem apague o atualizacoes.json.
 
-Painel: versão 3.9.3
+Painel: versão 3.9.4
 
 | Tema | Plugin | Versão |
 |---|---|---|
-| 01 - Quantitativos de Acabamentos | JF - Área do Ambiente | 2.27.2 |
+| 01 - Quantitativos de Acabamentos | JF - Quantitativos de Acabamentos | 2.27.4 |
 | 02 - Tabela das Esquadrias | JF - Gerar Relatório - Esquadrias | 1.24.0 |
 | 03 - Print e Tour 360 | JF - Print em Lote | 1.9.1 |
 | 03 - Print e Tour 360 | JF - Tour 360 IA | 1.0.1 |
