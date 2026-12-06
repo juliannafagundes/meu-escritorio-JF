@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Área do Ambiente",
-      "versao": "2.26.7",
+      "versao": "2.27.0",
       "tema": "04 - Área dos Ambientes",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "2da020b8cf3ec84dcf4e44ae03a636ec",
-      "sha256": "2a8a46fb4cb0d64e4717af1f73ab3aba5ddc3e56213df55b24aa0970b9c61bfc",
-      "notas": "Área do Ambiente 2.26.7: contorno grosso em volta dos vãos na paginação, lista de materiais já usados nas abas Tinta e Porcelanato, e a linha da Tinta atravessa móveis e louças encostados na parede."
+      "iv": "13d31353d1689ad81ad0a02ef67c0290",
+      "sha256": "c15103572b267dd3c44a60d9e2f33c1c40b67d1d74144c392237dd6837e5d21e",
+      "notas": "Área do Ambiente 2.27.0: Acabamentos de Parede (tinta, textura, papel de parede, gesso 3D) com forma branca de 2 mm, Paginação de Piso e Parede com rodapé, nova aba Etiquetas por cena e nomes de etiqueta novos."
     },
     {
       "pasta": "esquadrias_relatorio",
