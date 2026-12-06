@@ -1,18 +1,18 @@
 {
-  "gerado_em": "01/12/2026 17:31",
+  "gerado_em": "06/12/2026 01:39",
   "painel": {
-    "versao": "3.9.2",
+    "versao": "3.9.3",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "c2484d8323cf5c9aeaa5216da3073abb",
-    "sha256": "ec8f5d5044baf915043d67ed02e1f1cfc593c21f8d0ce004d2f0aa0522cbd7b2",
-    "notas": "Barra única \"Conjunto\" com todos os plugins em pares, igual ao Conjunto grande do SketchUp: estreite a barra até 2 botões de largura para ficar em duas colunas, com uma linha separando cada tema. Substitui as barras Coluna 1/Coluna 2."
+    "iv": "ec5e2481a85bb542448e6f1a303d8f17",
+    "sha256": "7149be47dc29263a737d8b9f41cafac2abf4f9359768854cc55fb70639e40fda",
+    "notas": "Painel 3.9.3: ícone LINEAR TECH para o novo plugin Seções e Vistas (tema 05)."
   },
   "plugins": [
     {
       "pasta": "jf_folga_portas",
       "titulo": "JF - Ferramentas de Portas",
       "versao": "1.12.0",
-      "tema": "06 - Ferramentas",
+      "tema": "07 - Ferramentas",
       "arquivo": "plugins/jf_folga_portas.jfpack",
       "iv": "6db155402bdc2511c8c49b329961338f",
       "sha256": "ba977ed23941655f529de886ff368fdd6bb87fd9b97200608b160fb0b9f99a1d",
@@ -52,7 +52,7 @@
       "pasta": "jf_etiquetas_anotacao",
       "titulo": "JF - Etiquetas Anotação",
       "versao": "1.6.0",
-      "tema": "08 - Organização das Cenas e Etiquetas",
+      "tema": "09 - Organização das Cenas e Etiquetas",
       "arquivo": "plugins/jf_etiquetas_anotacao.jfpack",
       "iv": "d3882baba85cfd512f827cafd7dc5089",
       "sha256": "af8892624b5e962e6c551cc87e1183b4c54629b0650459eb0a42a653c5051a4a",
@@ -82,7 +82,7 @@
       "pasta": "jf_det_marcenaria",
       "titulo": "JF - Det.Marcenaria",
       "versao": "6.5.1",
-      "tema": "05 - Detalhamentos e Layout",
+      "tema": "06 - Detalhamentos e Layout",
       "arquivo": "plugins/jf_det_marcenaria.jfpack",
       "iv": "d3bf3ef1faf8b9c08243baf80acebf77",
       "sha256": "8b33e642bd20569bc53e543bf95cbedf0a6d532e5926322f92e120f6ec84fbd4",
@@ -92,7 +92,7 @@
       "pasta": "anotacoes_checklist",
       "titulo": "JF - Checklist do projeto",
       "versao": "1.5.0",
-      "tema": "09 - Checklist do Projeto",
+      "tema": "10 - Checklist do Projeto",
       "arquivo": "plugins/anotacoes_checklist.jfpack",
       "iv": "28dfc8df8684acaa001530e2c89f45eb",
       "sha256": "98c4e1d46c8770814467effb5751c6a1750fac36832e4ede9fb2ecb2ee51e17e",
@@ -102,7 +102,7 @@
       "pasta": "memorial_mobiliario",
       "titulo": "Gerar relatório - Mobiliário",
       "versao": "1.3.0",
-      "tema": "07 - Mobiliário",
+      "tema": "08 - Mobiliário",
       "arquivo": "plugins/memorial_mobiliario.jfpack",
       "iv": "57480de89496b9f2b997c9b65e58fbb1",
       "sha256": "a80e86c190a5dcf30ddd0bcba6fd97117d4d909a467661f345e7dcfac4a14e82",
@@ -117,6 +117,16 @@
       "iv": "90d3db2f27f300b7e013296e6ce1990b",
       "sha256": "17ee5446443f3c4990567c238a9d3709f494ef47217b4aeaff876a0f5eb4d0d4",
       "notas": "Alturas na planta agora em só 3 etiquetas: elétrica (tomadas e interruptores), hidráulica e ponto de parede; as etiquetas antigas são trocadas sozinhas."
+    },
+    {
+      "pasta": "jf_secoes_vistas",
+      "titulo": "JF - Seções e Vistas",
+      "versao": "1.1.0",
+      "tema": "05 - Seções e Vistas",
+      "arquivo": "plugins/jf_secoes_vistas.jfpack",
+      "iv": "1bb9e1bb02c33f856d0109e162858cc7",
+      "sha256": "e7465cbbddaa38250a45c4ce83baf628b751b0d30ed572b864aa675ff018b118",
+      "notas": "Novo: anota no piso as seções existentes e insere a simbologia de vistas A/B/C/D, criando as cenas das 4 paredes."
     }
   ],
   "remover": [
