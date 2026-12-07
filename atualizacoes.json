@@ -1,5 +1,5 @@
 {
-  "gerado_em": "07/12/2026 10:56",
+  "gerado_em": "07/12/2026 10:59",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -81,12 +81,12 @@
     {
       "pasta": "jf_det_marcenaria",
       "titulo": "JF - Det.Marcenaria",
-      "versao": "6.6.1",
+      "versao": "6.6.2",
       "tema": "06 - Detalhamentos e Layout",
       "arquivo": "plugins/jf_det_marcenaria.jfpack",
-      "iv": "711c7fda720170d30f5473421f5279ed",
-      "sha256": "33375ea166dbdd77ab033fef06bba969ece014c885f199e519f6c2fef9d4c0e9",
-      "notas": "Det.Marcenaria 6.6.1: nas pranchas, lista \"Móveis que aparecem nesta cena\" com olho para ligar/desligar cada móvel na cena do SketchUp e no LayOut, mostrando em que outras cenas ele também aparece."
+      "iv": "3c2c2edb45395472d035a1105a66b7e5",
+      "sha256": "6941685a7bfa86c7457a0442e577b151980ac328b895700a9426e8493517c775",
+      "notas": "Det.Marcenaria 6.6.2: botão \"⟳ Atualizar cenas\" nas pranchas (relê móveis, etiquetas e câmeras e refaz as prévias) e prévia com erro não trava mais a fila."
     },
     {
       "pasta": "jf_det_marmoraria",

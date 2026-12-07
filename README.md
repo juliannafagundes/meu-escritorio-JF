@@ -13,7 +13,7 @@ Painel: versão 3.9.6
 | 03 - Print e Tour 360 | JF - Visualizador 3D | 1.2.0 |
 | 04 - Pontos de Instalações | JF - Projeto de Pontos de Instalações | 2.0.2 |
 | 05 - Seções e Vistas | JF - Seções e Vistas | 1.1.2 |
-| 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.6.1 |
+| 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.6.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marmoraria | 6.5.2 |
 | 07 - Ferramentas | JF - Ferramentas das Marcenarias | 1.13.0 |
 | 08 - Mobiliário | Gerar relatório - Mobiliário | 1.3.0 |
