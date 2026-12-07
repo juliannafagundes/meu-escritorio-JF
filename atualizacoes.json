@@ -1,22 +1,22 @@
 {
-  "gerado_em": "06/12/2026 22:07",
+  "gerado_em": "07/12/2026 09:37",
   "painel": {
-    "versao": "3.9.5",
+    "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "bb9013f7ae4e90a56d80a7cb1d77e8c5",
-    "sha256": "cdc03ddb8565207ed59ade32c7fb0e59729e4b4a1db908209d1d245515414042",
-    "notas": "Painel 3.9.5: ícones LINEAR TECH para o novo Det.Marmoraria."
+    "iv": "3924edab3281ac95592097bf48667c9c",
+    "sha256": "f68a7e17de036163ea25750abb793630c2fa9eea2340ace7c0c5f44f2e63af26",
+    "notas": "Painel 3.9.6: ícones LINEAR TECH para Puxadores e Etiqueta."
   },
   "plugins": [
     {
       "pasta": "jf_folga_portas",
-      "titulo": "JF - Ferramentas de Portas",
-      "versao": "1.12.0",
+      "titulo": "JF - Ferramentas das Marcenarias",
+      "versao": "1.13.0",
       "tema": "07 - Ferramentas",
       "arquivo": "plugins/jf_folga_portas.jfpack",
-      "iv": "6db155402bdc2511c8c49b329961338f",
-      "sha256": "ba977ed23941655f529de886ff368fdd6bb87fd9b97200608b160fb0b9f99a1d",
-      "notas": ""
+      "iv": "35af365a71ad046470670876e90f24c9",
+      "sha256": "40002d1c07aa676890e8d1e2cce89b66957f383879486daea83e8d4136f4b7e6",
+      "notas": "Ferramentas das Marcenarias 1.13.0 (antigo Ferramentas de Portas): novos botões Puxadores (biblioteca, etiqueta PUXADORES automática) e Etiqueta (etiquetas da marcenaria e das cenas dos detalhamentos)."
     },
     {
       "pasta": "jf_print_lote",
