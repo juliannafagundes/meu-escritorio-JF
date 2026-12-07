@@ -1,5 +1,5 @@
 {
-  "gerado_em": "07/12/2026 10:41",
+  "gerado_em": "07/12/2026 10:56",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -81,12 +81,12 @@
     {
       "pasta": "jf_det_marcenaria",
       "titulo": "JF - Det.Marcenaria",
-      "versao": "6.6.0",
+      "versao": "6.6.1",
       "tema": "06 - Detalhamentos e Layout",
       "arquivo": "plugins/jf_det_marcenaria.jfpack",
-      "iv": "36cd87e9eb442973ba7511fef89273e4",
-      "sha256": "34959cb281f563b0125e1797e9cba62ad9f64d00ac24d9c04ff942f5e0c13986",
-      "notas": "Det.Marcenaria 6.6.0: cada cena DET esconde os móveis de outras cenas que vazavam nela; etiquetas por janela nas pranchas; botão \"Atualizar no LayOut\"; vista do móvel enquadra pelo tamanho real."
+      "iv": "711c7fda720170d30f5473421f5279ed",
+      "sha256": "33375ea166dbdd77ab033fef06bba969ece014c885f199e519f6c2fef9d4c0e9",
+      "notas": "Det.Marcenaria 6.6.1: nas pranchas, lista \"Móveis que aparecem nesta cena\" com olho para ligar/desligar cada móvel na cena do SketchUp e no LayOut, mostrando em que outras cenas ele também aparece."
     },
     {
       "pasta": "jf_det_marmoraria",
