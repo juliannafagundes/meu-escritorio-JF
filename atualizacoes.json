@@ -1,11 +1,11 @@
 {
-  "gerado_em": "06/12/2026 02:07",
+  "gerado_em": "06/12/2026 22:07",
   "painel": {
-    "versao": "3.9.4",
+    "versao": "3.9.5",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "e140a271940c85ff6f07aa536c5a2493",
-    "sha256": "662be387241a19e85c49cdaf21a31c5e6020b546934c18200540c4e5f427b925",
-    "notas": "Painel 3.9.4: Quantitativos de Acabamentos mantém o ícone LINEAR TECH."
+    "iv": "bb9013f7ae4e90a56d80a7cb1d77e8c5",
+    "sha256": "cdc03ddb8565207ed59ade32c7fb0e59729e4b4a1db908209d1d245515414042",
+    "notas": "Painel 3.9.5: ícones LINEAR TECH para o novo Det.Marmoraria."
   },
   "plugins": [
     {
@@ -89,6 +89,16 @@
       "notas": "Pranchas: botão \"Duplicar\" (pranchas marcadas ou a aberta, com as mesmas janelas); zoom com a rodinha do mouse no ponto do cursor e andar pela prancha com o botão do meio."
     },
     {
+      "pasta": "jf_det_marmoraria",
+      "titulo": "JF - Det.Marmoraria",
+      "versao": "6.5.2",
+      "tema": "06 - Detalhamentos e Layout",
+      "arquivo": "plugins/jf_det_marmoraria.jfpack",
+      "iv": "e05c5666e6a1c262413803de22c0b5f8",
+      "sha256": "2ae3771948ed3affd0afa06909050a37e337db192c601cbc8e5a9f5cfdbbba86",
+      "notas": "Novo: Det. Marmoraria — monte as pranchas das cenas DET. MARMORARIA 01..10 com prévia, corte as janelas e exporte prontas para o LayOut."
+    },
+    {
       "pasta": "anotacoes_checklist",
       "titulo": "JF - Checklist do projeto",
       "versao": "1.5.0",
@@ -121,12 +131,12 @@
     {
       "pasta": "jf_secoes_vistas",
       "titulo": "JF - Seções e Vistas",
-      "versao": "1.1.0",
+      "versao": "1.1.2",
       "tema": "05 - Seções e Vistas",
       "arquivo": "plugins/jf_secoes_vistas.jfpack",
-      "iv": "1bb9e1bb02c33f856d0109e162858cc7",
-      "sha256": "e7465cbbddaa38250a45c4ce83baf628b751b0d30ed572b864aa675ff018b118",
-      "notas": "Novo: anota no piso as seções existentes e insere a simbologia de vistas A/B/C/D, criando as cenas das 4 paredes."
+      "iv": "59465f5582726d8a9797399799e8aff4",
+      "sha256": "8c3c3200752dfb21ffd4b81afdaa39e848d6aec5d8f4a44e7c4f00d492eef210",
+      "notas": "Seções e Vistas 1.1.2: exportar a lista de tipos em .txt ou Word e importar de volta; as cenas das vistas guardam a visibilidade de todas as etiquetas e pastas como estão na hora."
     }
   ],
   "remover": [

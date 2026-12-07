@@ -2,7 +2,7 @@
 
 Arquivos lidos automaticamente pelo plugin JF - Meu Escritório. Não mude os nomes nem apague o atualizacoes.json.
 
-Painel: versão 3.9.4
+Painel: versão 3.9.5
 
 | Tema | Plugin | Versão |
 |---|---|---|
@@ -12,8 +12,9 @@ Painel: versão 3.9.4
 | 03 - Print e Tour 360 | JF - Tour 360 IA | 1.0.1 |
 | 03 - Print e Tour 360 | JF - Visualizador 3D | 1.2.0 |
 | 04 - Pontos de Instalações | JF - Projeto de Pontos de Instalações | 2.0.2 |
-| 05 - Seções e Vistas | JF - Seções e Vistas | 1.1.0 |
+| 05 - Seções e Vistas | JF - Seções e Vistas | 1.1.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.5.1 |
+| 06 - Detalhamentos e Layout | JF - Det.Marmoraria | 6.5.2 |
 | 07 - Ferramentas | JF - Ferramentas de Portas | 1.12.0 |
 | 08 - Mobiliário | Gerar relatório - Mobiliário | 1.3.0 |
 | 09 - Organização das Cenas e Etiquetas | JF - Etiquetas Anotação | 1.6.0 |
