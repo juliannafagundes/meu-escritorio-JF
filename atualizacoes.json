@@ -1,5 +1,5 @@
 {
-  "gerado_em": "07/12/2026 09:37",
+  "gerado_em": "07/12/2026 10:41",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -81,12 +81,12 @@
     {
       "pasta": "jf_det_marcenaria",
       "titulo": "JF - Det.Marcenaria",
-      "versao": "6.5.1",
+      "versao": "6.6.0",
       "tema": "06 - Detalhamentos e Layout",
       "arquivo": "plugins/jf_det_marcenaria.jfpack",
-      "iv": "d3bf3ef1faf8b9c08243baf80acebf77",
-      "sha256": "8b33e642bd20569bc53e543bf95cbedf0a6d532e5926322f92e120f6ec84fbd4",
-      "notas": "Pranchas: botão \"Duplicar\" (pranchas marcadas ou a aberta, com as mesmas janelas); zoom com a rodinha do mouse no ponto do cursor e andar pela prancha com o botão do meio."
+      "iv": "36cd87e9eb442973ba7511fef89273e4",
+      "sha256": "34959cb281f563b0125e1797e9cba62ad9f64d00ac24d9c04ff942f5e0c13986",
+      "notas": "Det.Marcenaria 6.6.0: cada cena DET esconde os móveis de outras cenas que vazavam nela; etiquetas por janela nas pranchas; botão \"Atualizar no LayOut\"; vista do móvel enquadra pelo tamanho real."
     },
     {
       "pasta": "jf_det_marmoraria",
