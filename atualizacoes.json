@@ -1,5 +1,5 @@
 {
-  "gerado_em": "09/12/2026 11:25",
+  "gerado_em": "09/12/2026 18:13",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Quantitativos de Acabamentos",
-      "versao": "2.28.0",
+      "versao": "2.29.0",
       "tema": "01 - Quantitativos de Acabamentos",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "f4f1a04c8fc20de6b63a363906c554e9",
-      "sha256": "66efde80044e214a7faa1cf809f8d31fa2af0766c9ee39339453715c6de55761",
-      "notas": "Quantitativos de Acabamentos 2.28.0: modelar o rodapé (desenhar clicando nos cantos ou transformar linhas em rodapé), com perfil reto, frisado ou chanfrado, altura e espessura; vai para a etiqueta RODAPÉ e já entra no relatório."
+      "iv": "fcf8b8481daba0d267518c93260a47dc",
+      "sha256": "d469ab4d8a8558e65ef426d52d56da6ec6b81df5eb5082ee0256be1c9b74ab0d",
+      "notas": "Quantitativos de Acabamentos 2.29.0: início da paginação num ponto escolhido no modelo (📍), também no editor da hachura, e lista das paredes na aba Acabamentos de Parede."
     },
     {
       "pasta": "esquadrias_relatorio",

@@ -6,7 +6,7 @@ Painel: versão 3.9.6
 
 | Tema | Plugin | Versão |
 |---|---|---|
-| 01 - Quantitativos de Acabamentos | JF - Quantitativos de Acabamentos | 2.28.0 |
+| 01 - Quantitativos de Acabamentos | JF - Quantitativos de Acabamentos | 2.29.0 |
 | 02 - Tabela das Esquadrias | JF - Gerar Relatório - Esquadrias | 1.24.0 |
 | 03 - Print e Tour 360 | JF - Print em Lote | 1.9.1 |
 | 03 - Print e Tour 360 | JF - Tour 360 IA | 1.0.1 |
