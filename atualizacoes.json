@@ -1,5 +1,5 @@
 {
-  "gerado_em": "07/12/2026 10:59",
+  "gerado_em": "09/12/2026 11:25",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -61,12 +61,12 @@
     {
       "pasta": "jf_gerar_relatorio",
       "titulo": "JF - Quantitativos de Acabamentos",
-      "versao": "2.27.4",
+      "versao": "2.28.0",
       "tema": "01 - Quantitativos de Acabamentos",
       "arquivo": "plugins/jf_gerar_relatorio.jfpack",
-      "iv": "1861570a7da9acb3d0ddbb7c22994f84",
-      "sha256": "e806682a7a7250bbbac89eb262c7a8f4acd6280c078b8499cda9709cbaa7017b",
-      "notas": "Quantitativos de Acabamentos 2.27.4 (antigo Área do Ambiente): novo nome e aba Etiquetas mais rápida — arrastar para marcar várias, Shift+clique, Marcar/Desmarcar tudo, Selecionar todas as cenas e desfazer."
+      "iv": "f4f1a04c8fc20de6b63a363906c554e9",
+      "sha256": "66efde80044e214a7faa1cf809f8d31fa2af0766c9ee39339453715c6de55761",
+      "notas": "Quantitativos de Acabamentos 2.28.0: modelar o rodapé (desenhar clicando nos cantos ou transformar linhas em rodapé), com perfil reto, frisado ou chanfrado, altura e espessura; vai para a etiqueta RODAPÉ e já entra no relatório."
     },
     {
       "pasta": "esquadrias_relatorio",
