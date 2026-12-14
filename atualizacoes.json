@@ -1,5 +1,5 @@
 {
-  "gerado_em": "09/12/2026 18:13",
+  "gerado_em": "14/12/2026 17:44",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -11,12 +11,12 @@
     {
       "pasta": "jf_folga_portas",
       "titulo": "JF - Ferramentas das Marcenarias",
-      "versao": "1.13.0",
+      "versao": "1.13.1",
       "tema": "07 - Ferramentas",
       "arquivo": "plugins/jf_folga_portas.jfpack",
-      "iv": "35af365a71ad046470670876e90f24c9",
-      "sha256": "40002d1c07aa676890e8d1e2cce89b66957f383879486daea83e8d4136f4b7e6",
-      "notas": "Ferramentas das Marcenarias 1.13.0 (antigo Ferramentas de Portas): novos botões Puxadores (biblioteca, etiqueta PUXADORES automática) e Etiqueta (etiquetas da marcenaria e das cenas dos detalhamentos)."
+      "iv": "0ad2354e87b6cda992dcf1fcdc342b9e",
+      "sha256": "8ffdfc940b93ec3e16bff76699975a019b7e7744c57f3e4ff9a0aee6838f1242",
+      "notas": "Ferramentas das Marcenarias 1.13.1: Espessura aceita o grupo da face (face \"chapada\" dentro de grupo/componente) e mostra a lista do que vai ganhar espessura, com o motivo quando algo não dá."
     },
     {
       "pasta": "jf_print_lote",
