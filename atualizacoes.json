@@ -1,5 +1,5 @@
 {
-  "gerado_em": "14/12/2026 17:44",
+  "gerado_em": "18/12/2026 12:04",
   "painel": {
     "versao": "3.9.6",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -121,12 +121,12 @@
     {
       "pasta": "jf_tomadas_relatorio",
       "titulo": "JF - Projeto de Pontos de Instalações",
-      "versao": "2.0.2",
+      "versao": "2.0.5",
       "tema": "04 - Pontos de Instalações",
       "arquivo": "plugins/jf_tomadas_relatorio.jfpack",
-      "iv": "90d3db2f27f300b7e013296e6ce1990b",
-      "sha256": "17ee5446443f3c4990567c238a9d3709f494ef47217b4aeaff876a0f5eb4d0d4",
-      "notas": "Alturas na planta agora em só 3 etiquetas: elétrica (tomadas e interruptores), hidráulica e ponto de parede; as etiquetas antigas são trocadas sozinhas."
+      "iv": "f24ddd5079c68fa196c6704f147e9324",
+      "sha256": "a889f5c9c65866cb9c7e58e06e5589a1ea27dacdb37439e7a023cfb118dbe2b5",
+      "notas": "Projeto de Pontos de Instalações 2.0.5: memorial de compra de Tomadas e Interruptores numa tabela só, números das alturas soltos no modelo (arrastar, chamada com linha, pontos empilhados lado a lado, botão direito para mudar o jeito), símbolo da planta como imagem dos pontos de LED/hidráulica e nomes de arquivo curtos para o Windows."
     },
     {
       "pasta": "jf_secoes_vistas",

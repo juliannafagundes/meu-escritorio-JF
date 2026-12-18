@@ -11,7 +11,7 @@ Painel: versão 3.9.6
 | 03 - Print e Tour 360 | JF - Print em Lote | 1.9.1 |
 | 03 - Print e Tour 360 | JF - Tour 360 IA | 1.0.1 |
 | 03 - Print e Tour 360 | JF - Visualizador 3D | 1.2.0 |
-| 04 - Pontos de Instalações | JF - Projeto de Pontos de Instalações | 2.0.2 |
+| 04 - Pontos de Instalações | JF - Projeto de Pontos de Instalações | 2.0.5 |
 | 05 - Seções e Vistas | JF - Seções e Vistas | 1.1.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.6.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marmoraria | 6.5.2 |
