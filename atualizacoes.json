@@ -1,11 +1,11 @@
 {
-  "gerado_em": "18/12/2026 12:04",
+  "gerado_em": "21/12/2026 15:34",
   "painel": {
-    "versao": "3.9.6",
+    "versao": "3.9.7",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
-    "iv": "3924edab3281ac95592097bf48667c9c",
-    "sha256": "f68a7e17de036163ea25750abb793630c2fa9eea2340ace7c0c5f44f2e63af26",
-    "notas": "Painel 3.9.6: ícones LINEAR TECH para Puxadores e Etiqueta."
+    "iv": "b69b0b3fabc4846f42e39a27e3faf50f",
+    "sha256": "6bf22f983093cbb58871023dee1a4a3238fb59e086fd712335f275b340b18630",
+    "notas": "Painel 3.9.7: ícone LINEAR TECH para o novo Etiquetas e Cenas."
   },
   "plugins": [
     {
@@ -57,6 +57,16 @@
       "iv": "d3882baba85cfd512f827cafd7dc5089",
       "sha256": "af8892624b5e962e6c551cc87e1183b4c54629b0650459eb0a42a653c5051a4a",
       "notas": ""
+    },
+    {
+      "pasta": "jf_etiquetas_cenas",
+      "titulo": "JF - Etiquetas e Cenas",
+      "versao": "1.1.0",
+      "tema": "09 - Organização das Cenas e Etiquetas",
+      "arquivo": "plugins/jf_etiquetas_cenas.jfpack",
+      "iv": "e657764a18119ec3c5672d2b0507087f",
+      "sha256": "1b56d566e3eb73f729693f02a14e5c7e8204e344eb18104bb9f8115141039cd1",
+      "notas": "Novo: Etiquetas e Cenas — cores de várias etiquetas de uma vez, pastas, tracejado, levar etiquetas e cenas para outro arquivo, criar/numerar/ordenar cenas e tabela das etiquetas de cada cena."
     },
     {
       "pasta": "jf_gerar_relatorio",
