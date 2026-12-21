@@ -2,7 +2,7 @@
 
 Arquivos lidos automaticamente pelo plugin JF - Meu Escritório. Não mude os nomes nem apague o atualizacoes.json.
 
-Painel: versão 3.9.7
+Painel: versão 3.9.8
 
 | Tema | Plugin | Versão |
 |---|---|---|
@@ -15,8 +15,9 @@ Painel: versão 3.9.7
 | 05 - Seções e Vistas | JF - Seções e Vistas | 1.1.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marcenaria | 6.6.2 |
 | 06 - Detalhamentos e Layout | JF - Det.Marmoraria | 6.5.2 |
-| 07 - Ferramentas | JF - Ferramentas das Marcenarias | 1.13.1 |
-| 08 - Mobiliário | Gerar relatório - Mobiliário | 1.3.0 |
-| 09 - Organização das Cenas e Etiquetas | JF - Etiquetas Anotação | 1.6.0 |
-| 09 - Organização das Cenas e Etiquetas | JF - Etiquetas e Cenas | 1.1.0 |
-| 10 - Checklist do Projeto | JF - Checklist do projeto | 1.5.0 |
+| 07 - Modelagem da Marcenaria | JF - Marcenaria Paramétrica | 1.0.0 |
+| 08 - Ferramentas | JF - Ferramentas das Marcenarias | 1.13.1 |
+| 09 - Mobiliário | Gerar relatório - Mobiliário | 1.3.0 |
+| 10 - Organização das Cenas e Etiquetas | JF - Etiquetas Anotação | 1.6.0 |
+| 10 - Organização das Cenas e Etiquetas | JF - Etiquetas e Cenas | 1.1.0 |
+| 11 - Checklist do Projeto | JF - Checklist do projeto | 1.5.0 |
