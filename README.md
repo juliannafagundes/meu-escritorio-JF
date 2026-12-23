@@ -18,6 +18,5 @@ Painel: versão 3.9.8
 | 07 - Modelagem da Marcenaria | JF - Marcenaria Paramétrica | 1.0.0 |
 | 08 - Ferramentas | JF - Ferramentas das Marcenarias | 1.13.1 |
 | 09 - Mobiliário | Gerar relatório - Mobiliário | 1.3.0 |
-| 10 - Organização das Cenas e Etiquetas | JF - Etiquetas Anotação | 1.6.0 |
 | 10 - Organização das Cenas e Etiquetas | JF - Etiquetas e Cenas | 1.1.1 |
 | 11 - Checklist do Projeto | JF - Checklist do projeto | 1.5.0 |

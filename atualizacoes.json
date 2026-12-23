@@ -1,5 +1,5 @@
 {
-  "gerado_em": "23/12/2026 00:01",
+  "gerado_em": "23/12/2026 00:22",
   "painel": {
     "versao": "3.9.8",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -47,16 +47,6 @@
       "iv": "f6332af48c99395a5e9b249479f48502",
       "sha256": "5583fc495dc44008c6eb7eb63254b917173381e8ec2ba75d13edd83f48faa864",
       "notas": "Baixar HTML: pergunta a pasta onde salvar (lembra a última), avisa se o arquivo já existe e mostra onde salvou."
-    },
-    {
-      "pasta": "jf_etiquetas_anotacao",
-      "titulo": "JF - Etiquetas Anotação",
-      "versao": "1.6.0",
-      "tema": "10 - Organização das Cenas e Etiquetas",
-      "arquivo": "plugins/jf_etiquetas_anotacao.jfpack",
-      "iv": "d3882baba85cfd512f827cafd7dc5089",
-      "sha256": "af8892624b5e962e6c551cc87e1183b4c54629b0650459eb0a42a653c5051a4a",
-      "notas": ""
     },
     {
       "pasta": "jf_etiquetas_cenas",
@@ -160,6 +150,7 @@
     }
   ],
   "remover": [
-    "tour360"
+    "tour360",
+    "jf_etiquetas_anotacao"
   ]
 }
