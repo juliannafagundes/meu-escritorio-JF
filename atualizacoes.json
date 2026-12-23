@@ -1,5 +1,5 @@
 {
-  "gerado_em": "23/12/2026 00:58",
+  "gerado_em": "23/12/2026 01:55",
   "painel": {
     "versao": "3.9.8",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -141,12 +141,12 @@
     {
       "pasta": "jf_secoes_vistas",
       "titulo": "JF - Seções e Vistas",
-      "versao": "1.1.2",
+      "versao": "1.2.0",
       "tema": "05 - Seções e Vistas",
       "arquivo": "plugins/jf_secoes_vistas.jfpack",
-      "iv": "59465f5582726d8a9797399799e8aff4",
-      "sha256": "8c3c3200752dfb21ffd4b81afdaa39e848d6aec5d8f4a44e7c4f00d492eef210",
-      "notas": "Seções e Vistas 1.1.2: exportar a lista de tipos em .txt ou Word e importar de volta; as cenas das vistas guardam a visibilidade de todas as etiquetas e pastas como estão na hora."
+      "iv": "f98253798072530b186a19bbfbd80051",
+      "sha256": "2fea019f3610acaaaf838cab49a8de7afe7edf4d041197f76e3faf87dcb02150",
+      "notas": "Seções e Vistas 1.2.0: nova parte 4 \"Cortes das cenas\" — tabela com o corte ativo de cada cena e se mostra planos e cortes de seção, para trocar tudo de uma vez."
     }
   ],
   "remover": [
