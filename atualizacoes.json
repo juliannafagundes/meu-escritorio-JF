@@ -1,5 +1,5 @@
 {
-  "gerado_em": "23/12/2026 00:22",
+  "gerado_em": "23/12/2026 00:28",
   "painel": {
     "versao": "3.9.8",
     "arquivo": "painel/JF_Meu_Escritorio.jfpack",
@@ -51,12 +51,12 @@
     {
       "pasta": "jf_etiquetas_cenas",
       "titulo": "JF - Etiquetas e Cenas",
-      "versao": "1.1.1",
+      "versao": "1.1.2",
       "tema": "10 - Organização das Cenas e Etiquetas",
       "arquivo": "plugins/jf_etiquetas_cenas.jfpack",
-      "iv": "e4651141fbd8997ed0776b4c556162c6",
-      "sha256": "3003589555c1a9cfc15fa4309ed5bb65cff94430ad2f8b570c78dc7471423f33",
-      "notas": "Etiquetas e Cenas 1.1.1: na aba Etiquetas por cena, clique troca só uma célula e Ctrl + arrastar marca várias (passar o mouse não oculta mais tudo); nome da cena inteiro no cabeçalho."
+      "iv": "c0e0765c39263d5394a949f4fc536f88",
+      "sha256": "6855fdbf3a18e0e09e43756bc9512670914128bcfb9d0643212dfa16a1f73193",
+      "notas": "Etiquetas e Cenas 1.1.2: a tabela Etiquetas por cena agora lê e grava certo as etiquetas que nascem ocultas nas cenas novas (ex.: -ANOTAÇÃO-PLANOS DAS VISTAS do Seções e Vistas); ao salvar, a cena aberta já aparece no modelo e o plugin confere se tudo ficou como marcado."
     },
     {
       "pasta": "jf_gerar_relatorio",
